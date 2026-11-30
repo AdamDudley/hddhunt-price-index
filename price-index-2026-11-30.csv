@@ -1,0 +1,12 @@
+capacity_tb,cheapest_usd_per_tb,median_usd_per_tb,median_sample_n,price_usd,drive,brand,interface,form_factor,new_hdd_listings_in_tier,listing_last_updated,snapshot_date
+4,37.25,66.5,107,148.99,"HP 4 TB 3.5"" Internal Hard Drive 797267-B21",HP,SATA,"Internal 3.5""",288,2026-11-30T10:13:04.97411+00:00,2026-11-30
+6,33.33,67.36,93,199.99,"WD 6TB 3.5"" AE Datacenter Archive SATA III 64 MB Cache Enterprise Hard Drive (WD6001F4PZ)",Western Digital,SATA,"Internal 3.5""",160,2026-11-30T12:17:39.894466+00:00,2026-11-30
+8,28.75,85.0,132,229.99,MDD MAXDIGITALDATA MaxDigitalData 8TB 7200 RPM 256MB Cache SATA 6.0Gb/s 3.5inch Internal Hard Drive for NAS Network Storage (MD8000GSA25672NAS),MDD MAXDIGITALDATA,SATA,"Internal 3.5""",232,2026-11-30T09:25:28.429842+00:00,2026-11-30
+10,30.3,58.9,99,303.05,"10TB 3.5"" 6Gbps 7.2K SATA Hard Drive RVFR2 HUH721010ALE600",Generic,SATA,"Internal 3.5""",153,2026-11-30T10:01:31.806765+00:00,2026-11-30
+12,30.0,52.83,62,359.99,MDD MAXDIGITALDATA 12TB 7200 RPM 256MB Cache SATA 6.0Gb/s 3.5-inch Internal Hard Drive for Surveillance Storage (MD12TBGSA25672DVR) - 3 Years Warranty,MDD MAXDIGITALDATA,SATA,"Internal 3.5""",116,2026-11-30T11:07:22.045917+00:00,2026-11-30
+14,32.71,53.57,57,458.0,HP P09165-B21 Midline Helium - Hard Drive - 14 TB - Hot-Swap - 3.5 Inch Lff - SATA 6GB/S - 7200 RPM - with Low Profile Carrier,HP,SATA,"Internal 3.5""",82,2026-11-30T11:37:50.075243+00:00,2026-11-30
+16,41.19,50.43,40,659.0,"Seagate IronWolf Pro ST16000NE000 16 TB Hard Drive - 3.5"" Internal - SATA (SATA/600), Mechanical Hard Disk",Seagate,SATA,"Internal 3.5""",71,2026-11-30T11:15:58.822833+00:00,2026-11-30
+18,30.5,48.05,25,549.0,"Water Panther 18TB 7200 RPM SATA 6Gb/s 3.5"" HDD for Dell PowerEdge Servers | Enterprise Hard Drive in 14G Tray | Compatible with PER340 PER440 PER640 PER740",Water Panther,SATA,"Internal 3.5""",43,2026-11-30T11:10:09.510965+00:00,2026-11-30
+20,31.5,45.52,23,629.99,"MDD MAXDIGITALDATA 20TB 7200 RPM 256MB Cache SATA 6.0Gb/s 3.5'' Internal Hard Drive (for NAS, Network Storage) - 5 Years Warranty",MDD MAXDIGITALDATA,SATA,"Internal 3.5""",44,2026-11-30T11:15:18.452563+00:00,2026-11-30
+22,39.05,51.19,8,859.0,"TOSHIBA N300 Internal Hard Drive 22 Tb 7200 RPM 512 Mb 3.5"", W129161818 (Tb 7200 RPM 512 Mb 3.5 Serial Ata Iii)",Toshiba,SATA,"Internal 3.5""",20,2026-11-30T10:02:22.369856+00:00,2026-11-30
+24,33.33,55.62,18,799.99,Seagate Exos X24 ST24000NM000C 24TB 7200RPM SATA 6Gb/s 512MB Cache CMR 3.5-Inch Enterprise Hard Drive,Seagate,SATA,"Internal 3.5""",37,2026-11-30T11:49:10.821502+00:00,2026-11-30
