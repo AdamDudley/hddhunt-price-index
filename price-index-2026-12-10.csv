@@ -1,0 +1,12 @@
+capacity_tb,cheapest_usd_per_tb,median_usd_per_tb,median_sample_n,price_usd,drive,brand,interface,form_factor,new_hdd_listings_in_tier,listing_last_updated,snapshot_date
+4,37.25,65.0,107,148.99,"HP 4 TB 3.5"" Internal Hard Drive 797267-B21",HP,SATA,"Internal 3.5""",292,2026-12-10T09:28:29.230042+00:00,2026-12-10
+6,28.32,66.93,94,169.95,"WL 6TB 5700RPM 64MB Cache 5700RPM SATA III (6.0Gb/s) 3.5"" Internal Hard Drive (Desktop PC, CCTV DVR, NAS) - w/1 Year Warranty",White Label,SATA,"Internal 3.5""",167,2026-12-10T10:43:16.315987+00:00,2026-12-10
+8,29.87,82.06,132,238.95,MDD MAXDIGITALDATA MaxDigitalData 8TB 7200 RPM 256MB Cache SATA 6.0Gb/s 3.5inch Internal Hard Drive for NAS Network Storage (MD8000GSA25672NAS),MDD MAXDIGITALDATA,SATA,"Internal 3.5""",232,2026-12-10T11:16:23.233482+00:00,2026-12-10
+10,30.3,59.69,100,303.05,"10TB 3.5"" 6Gbps 7.2K SATA Hard Drive RVFR2 HUH721010ALE600",Generic,SATA,"Internal 3.5""",151,2026-12-10T12:25:06.679813+00:00,2026-12-10
+12,30.0,52.75,62,359.99,MDD MAXDIGITALDATA 12TB 7200 RPM 256MB Cache SATA 6.0Gb/s 3.5-inch Internal Hard Drive for Surveillance Storage (MD12TBGSA25672DVR) - 3 Years Warranty,MDD MAXDIGITALDATA,SATA,"Internal 3.5""",121,2026-12-10T09:17:02.910912+00:00,2026-12-10
+14,32.71,53.57,48,458.0,HP P09165-B21 Midline Helium - Hard Drive - 14 TB - Hot-Swap - 3.5 Inch Lff - SATA 6GB/S - 7200 RPM - with Low Profile Carrier,HP,SATA,"Internal 3.5""",71,2026-12-10T11:41:03.455486+00:00,2026-12-10
+16,39.37,51.34,46,629.99,"Seagate IronWolf Pro, 16 TB, Enterprise NAS Internal HDD –CMR 3.5 Inch, SATA 6 Gb/s, 7,200 RPM, 256 MB Cache for RAID Network Attached Storage (ST16000NT001)",Seagate,SATA,"Internal 3.5""",74,2026-12-10T12:11:10.426848+00:00,2026-12-10
+18,35.83,47.58,24,645.0,"HAYOOVANT Compatible for ST18000NM000J Exos X18 3.5"" 18TB SATA 6Gb 7.2K Enterprise Hard Drive",HAYOOVANT,SATA,"Internal 3.5""",39,2026-12-10T12:18:40.777357+00:00,2026-12-10
+20,34.95,49.95,23,698.99,BUFFALO Replacement Spare Hard Drive 20TB NAS-Grade for TeraStation 2/4/8 Bay (OP-HD20.0N),Buffalo,SATA,"Internal 3.5""",45,2026-12-10T12:11:47.403279+00:00,2026-12-10
+22,42.5,53.16,6,934.96,"Toshiba 22TB Enterprise Internal Hard Drive – MG Series 3.5"" SATA HDD for Server, Storage, 24/7 Operation, Hyperscale, Cloud (MG10AFA22TE)",Toshiba,SATA,"Internal 3.5""",18,2026-12-10T12:51:28.017456+00:00,2026-12-10
+24,43.72,56.36,16,1049.29,"Seagate Barracuda 24TB Internal Hard Drive, 7200 U/Min, 512MB Cache, SATA 6Gb/s, 3.5"" (ST24000DM001)",Seagate,SATA,"Internal 3.5""",32,2026-12-10T12:57:19.240732+00:00,2026-12-10
