@@ -1,0 +1,178 @@
+[
+  {
+    "tier": 4,
+    "pick": {
+      "name": "IBM 4 TB 3.5\" Internal Hard Drive",
+      "brand": "IBM",
+      "capacity_gb": 4000,
+      "price": 150.0,
+      "price_per_tb": 37.5,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T09:08:01.481506+00:00"
+    },
+    "tier_new_hdd_listings": "285",
+    "tier_median_price_per_tb": 64.93,
+    "tier_median_sample_n": 112
+  },
+  {
+    "tier": 6,
+    "pick": {
+      "name": "WL 6TB 5700RPM 64MB Cache 5700RPM SATA III (6.0Gb/s) 3.5\" Internal Hard Drive (Desktop PC, CCTV DVR, NAS) - w/1 Year Warranty",
+      "brand": "White Label",
+      "capacity_gb": 6000,
+      "price": 149.99,
+      "price_per_tb": 24.998333333333335,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T11:40:58.147174+00:00"
+    },
+    "tier_new_hdd_listings": "161",
+    "tier_median_price_per_tb": 64.08,
+    "tier_median_sample_n": 93
+  },
+  {
+    "tier": 8,
+    "pick": {
+      "name": "MDD MAXDIGITALDATA MaxDigitalData 8TB 7200 RPM 256MB Cache SATA 6.0Gb/s 3.5inch Internal Hard Drive for NAS Network Storage (MD8000GSA25672NAS)",
+      "brand": "MDD MAXDIGITALDATA",
+      "capacity_gb": 8000,
+      "price": 248.95,
+      "price_per_tb": 31.11875,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T12:26:59.592726+00:00"
+    },
+    "tier_new_hdd_listings": "232",
+    "tier_median_price_per_tb": 82.06,
+    "tier_median_sample_n": 132
+  },
+  {
+    "tier": 10,
+    "pick": {
+      "name": "10TB 3.5\" 6Gbps 7.2K SATA Hard Drive RVFR2 HUH721010ALE600",
+      "brand": "Generic",
+      "capacity_gb": 10000,
+      "price": 303.05,
+      "price_per_tb": 30.305,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T12:44:07.213919+00:00"
+    },
+    "tier_new_hdd_listings": "150",
+    "tier_median_price_per_tb": 59.45,
+    "tier_median_sample_n": 99
+  },
+  {
+    "tier": 12,
+    "pick": {
+      "name": "MDD MAXDIGITALDATA 12TB 7200 RPM 256MB Cache SATA 6.0Gb/s 3.5-inch Internal Hard Drive for Surveillance Storage (MD12TBGSA25672DVR) - 3 Years Warranty",
+      "brand": "MDD MAXDIGITALDATA",
+      "capacity_gb": 12000,
+      "price": 359.99,
+      "price_per_tb": 29.999166666666667,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T09:21:37.012621+00:00"
+    },
+    "tier_new_hdd_listings": "122",
+    "tier_median_price_per_tb": 52.62,
+    "tier_median_sample_n": 63
+  },
+  {
+    "tier": 14,
+    "pick": {
+      "name": "HP P09165-B21 Midline Helium - Hard Drive - 14 TB - Hot-Swap - 3.5 Inch Lff - SATA 6GB/S - 7200 RPM - with Low Profile Carrier",
+      "brand": "HP",
+      "capacity_gb": 14000,
+      "price": 458.0,
+      "price_per_tb": 32.714285714285715,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T13:01:50.019355+00:00"
+    },
+    "tier_new_hdd_listings": "72",
+    "tier_median_price_per_tb": 53.17,
+    "tier_median_sample_n": 49
+  },
+  {
+    "tier": 16,
+    "pick": {
+      "name": "Seagate IronWolf Pro, 16 TB, Enterprise NAS Internal HDD \u2013CMR 3.5 Inch, SATA 6 Gb/s, 7,200 RPM, 256 MB Cache for RAID Network Attached Storage (ST16000NT001)",
+      "brand": "Seagate",
+      "capacity_gb": 16000,
+      "price": 629.99,
+      "price_per_tb": 39.374375,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T11:25:01.486048+00:00"
+    },
+    "tier_new_hdd_listings": "66",
+    "tier_median_price_per_tb": 50.0,
+    "tier_median_sample_n": 43
+  },
+  {
+    "tier": 18,
+    "pick": {
+      "name": "IMBXHZQ Compatible ST18000NM000J Exos X18 3.5\" 18TB SATA 6Gb 7.2K Enterprise Hard Drive",
+      "brand": "IMBXHZQ",
+      "capacity_gb": 18000,
+      "price": 645.0,
+      "price_per_tb": 35.833333333333336,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T11:38:00.914376+00:00"
+    },
+    "tier_new_hdd_listings": "37",
+    "tier_median_price_per_tb": 47.58,
+    "tier_median_sample_n": 22
+  },
+  {
+    "tier": 20,
+    "pick": {
+      "name": "BUFFALO Replacement Spare Hard Drive 20TB NAS-Grade for TeraStation 2/4/8 Bay (OP-HD20.0N)",
+      "brand": "Buffalo",
+      "capacity_gb": 20000,
+      "price": 698.99,
+      "price_per_tb": 34.9495,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T12:10:16.287968+00:00"
+    },
+    "tier_new_hdd_listings": "51",
+    "tier_median_price_per_tb": 50.13,
+    "tier_median_sample_n": 26
+  },
+  {
+    "tier": 22,
+    "pick": {
+      "name": "Toshiba 22TB Enterprise Internal Hard Drive \u2013 MG Series 3.5\" SATA HDD for Server, Storage, 24/7 Operation, Hyperscale, Cloud (MG10AFA22TE)",
+      "brand": "Toshiba",
+      "capacity_gb": 22000,
+      "price": 931.0,
+      "price_per_tb": 42.31818181818182,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T13:01:35.075047+00:00"
+    },
+    "tier_new_hdd_listings": "22",
+    "tier_median_price_per_tb": 51.63,
+    "tier_median_sample_n": 7
+  },
+  {
+    "tier": 24,
+    "pick": {
+      "name": "Seagate Barracuda 24TB Internal Hard Drive, 7200 U/Min, 512MB Cache, SATA 6Gb/s, 3.5\" (ST24000DM001)",
+      "brand": "Seagate",
+      "capacity_gb": 24000,
+      "price": 969.99,
+      "price_per_tb": 40.41625,
+      "form_factor": "Internal 3.5\"",
+      "interface": "SATA",
+      "last_updated": "2026-12-17T10:00:21.875139+00:00"
+    },
+    "tier_new_hdd_listings": "29",
+    "tier_median_price_per_tb": 56.67,
+    "tier_median_sample_n": 13
+  }
+]
